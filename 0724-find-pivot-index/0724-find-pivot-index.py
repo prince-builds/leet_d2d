@@ -6,10 +6,8 @@ class Solution:
         for i in range(n):
             r=total-l-nums[i]
 
-
             if l==r:
                 return i
             l+=nums[i]
         return -1
-        
         
